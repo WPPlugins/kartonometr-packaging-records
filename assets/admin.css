@@ -1,0 +1,9 @@
+.kartonometr-wrap .nav-tab-wrapper { margin-bottom: 16px; }
+.kartonometr-filters label { margin-right: 16px; }
+.kartonometr-filters fieldset { margin: 12px 0; }
+.kartonometr-status { display: inline-block; margin: 0 12px 6px 0; }
+.kartonometr-summary { background: #fff; border: 1px solid #dcdcde; padding: 12px 16px; margin: 16px 0; max-width: 900px; }
+.kartonometr-progress { background: #e0e0e0; height: 14px; max-width: 640px; }
+.kartonometr-progress span { background: #2271b1; display: block; height: 100%; }
+.kartonometr-components select { max-width: 100%; }
+.kartonometr-help li { margin-bottom: 8px; max-width: 900px; }
